@@ -127,6 +127,8 @@ def build(cache, dist):
             "dotnet",
             "publish",
             "AQW2.csproj",
+            "-p:EnableSourceControlManagerQueries=false",
+            "-p:IncludeSourceRevisionInInformationalVersion=false",
             "-c",
             "Release",
             "-o",
