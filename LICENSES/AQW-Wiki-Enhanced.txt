@@ -1,0 +1,6 @@
+AQW Wiki Enhanced by Chaos Eye and contributors • GPL-3.0
+https://github.com/60GHz/aqw-wiki-enhanced
+26de641463df8b90b63e1dd24671a0141aabb7d8
+Adaptação local para o WebView2 do Mugetsu em 20/12/2026.
+Navegação no mesmo painel, compatibilidade com APIs opcionais e telemetria desativada.
+O código da extensão e a licença estão em src/Enhanced nos fontes e em Core/Enhanced no pacote.

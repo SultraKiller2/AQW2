@@ -1,0 +1,62 @@
+{
+  "enpt": {
+    "url": "https://huggingface.co/playto-mt/opus-mt-tc-big-en-pt-ct2/resolve/86bd3fee2b37851b8eb86747c1078b885f5808fd/opus-mt-tc-big-en-pt-ct2.tar.gz",
+    "size": 215500163,
+    "sha256": "1156e16459b33e3b027415b0781f09e1ddd24e10e9833371f53be8446151958c",
+    "root": "opus-mt-tc-big-en-pt-ct2",
+    "files": {
+      "config.json": 223,
+      "model.bin": 235625373,
+      "shared_vocabulary.json": 1008431,
+      "source.spm": 802741,
+      "target.spm": 824855
+    }
+  },
+  "pten": {
+    "url": "https://argos-net.com/v1/translate-pt_en-1_9.argosmodel",
+    "size": 69447231,
+    "sha256": "ae76df6f650895c16f2b582065014fab496755ca846ecb19fae81d51f332a38e",
+    "root": "translate-pt_en-1_9",
+    "files": {
+      "sentencepiece.model": 805638,
+      "model/config.json": 231,
+      "model/model.bin": 80130517,
+      "model/shared_vocabulary.json": 1119636
+    }
+  },
+  "enes": {
+    "url": "https://argos-net.com/v1/translate-en_es-1_0.argosmodel",
+    "size": 87503191,
+    "sha256": "d698d0ef87ad70d5d184b7fa6965905bf4368f09a2bb9ffb165a79bac96af0c4",
+    "root": "en_es",
+    "files": {
+      "sentencepiece.model": 795667,
+      "model/model.bin": 94392546,
+      "model/shared_vocabulary.txt": 301928
+    }
+  },
+  "ptes": {
+    "url": "https://argos-net.com/v1/translate-pt_es-1_0.argosmodel",
+    "size": 67509195,
+    "sha256": "72bdf5ef169f4321a810a03fe8639b207c925434d2abc90dfa6adc9a42197180",
+    "root": "translate-pt_es-1_0",
+    "files": {
+      "sentencepiece.model": 1170195,
+      "model/config.json": 188,
+      "model/model.bin": 70581637,
+      "model/shared_vocabulary.json": 949807
+    }
+  },
+  "espt": {
+    "url": "https://argos-net.com/v1/translate-es_pt-1_0.argosmodel",
+    "size": 67510435,
+    "sha256": "c772951dee3917f799b701bde0612331f54e1aa09d709dd057bee6b41bb04936",
+    "root": "translate-es_pt-1_0",
+    "files": {
+      "sentencepiece.model": 1170210,
+      "model/config.json": 188,
+      "model/model.bin": 70581637,
+      "model/shared_vocabulary.json": 949779
+    }
+  }
+}

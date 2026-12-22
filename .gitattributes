@@ -1,0 +1,12 @@
+* text=auto eol=lf
+src/Core/upstream/** -text linguist-vendored
+src/Enhanced/** -text
+src/Launcher/** -text
+src/Translators/** -text
+LICENSES/** -text
+*.zip binary
+*.gz binary
+*.ico binary
+*.png binary
+*.rgba binary
+*.woff2 binary
