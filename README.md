@@ -6,7 +6,7 @@ Launcher não oficial de AdventureQuest Worlds para **Windows x64**, baseado no 
 
 ## Instalação
 
-1. Na seção **Releases** do [repositório](https://github.com/SultraKiller2/Mugetsu), escolha `AQW2-windows-x64.zip`. O arquivo **Source code** contém os fontes para desenvolvimento.
+1. Na seção **Releases** do [repositório](https://github.com/SultraKiller2/AQW2), escolha `AQW2-windows-x64.zip`. O arquivo **Source code** contém os fontes para desenvolvimento.
 2. Extraia o ZIP inteiro para uma pasta com permissão de escrita.
 3. Execute **AQW2.exe**. Mantenha a pasta `Core` ao lado dele, inclusive ao criar um atalho.
 
